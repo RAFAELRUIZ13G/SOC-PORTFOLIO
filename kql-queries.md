@@ -65,9 +65,3 @@ I now check how values are written before I trust an empty result:
 AuthenticationEvents
 | distinct result
 ```
-
-**Other fixes I made along the way:**
-
-- To match several values, use `in ("A", "B")`. Writing `== "A or B"` searches for that whole phrase and returns nothing, with no error.
-- `==` needs the exact value, including upper and lower case. `has` matches a whole word and ignores case.
-- A `let` statement needs to run together with the query that uses it.
